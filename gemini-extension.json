@@ -1,0 +1,12 @@
+{
+  "name": "aifordatabase",
+  "version": "1.0.0",
+  "description": "AI for Database — SQL, Postgres, MySQL & Snowflake Analytics MCP extension for Gemini CLI",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "aifordatabase": {
+      "httpUrl": "https://mcp.aifordatabase.com/mcp",
+      "description": "AI for Database remote MCP server (Streamable HTTP, OAuth 2.1 + PKCE)"
+    }
+  }
+}
